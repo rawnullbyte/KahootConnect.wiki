@@ -21,7 +21,6 @@ Complete reverse engineering documentation of Kahoot's game protocol. This wiki 
 
 ### ⚠️ **Troubleshooting**
 - **[Error Handling](Error-Handling)** - Common errors and solutions
-- **[Complete Flow](Complete-Flow)** - End-to-end implementation examples
 
 ## 📖 Protocol Overview
 
