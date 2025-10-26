@@ -36,4 +36,3 @@ Kahoot uses a multi-layer protocol:
 - **New to Kahoot protocol?** Start with [Session Acquisition](Session-Acquisition)
 - **Building a bot?** Focus on [Game Events](Game-Events) and [Answer System](Answer-System)
 - **Debugging issues?** Check [Error Handling](Error-Handling)
-- **Want complete examples?** See [Complete Flow](Complete-Flow)
