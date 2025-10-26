@@ -1,5 +1,3 @@
-# Login Process (`Login-Process.md`)
-
 ## Login Sequence Overview
 
 The login process involves 5 sequential steps:
