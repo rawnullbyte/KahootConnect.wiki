@@ -1,7 +1,3 @@
-# Session Acquisition
-
-This page covers how to obtain an initial game session from Kahoot servers.
-
 ## HTTP Endpoint
 ```http
 GET https://kahoot.it/reserve/session/{GAME_PIN}/?{TIMESTAMP}
